@@ -6,5 +6,8 @@ Members:
 * Alonso Ortega (aayalao1@my.westga.edu) 
 * Mike Hamel (mhamel1@my.westga.edu)
 
-Purpose of the Project:
+Purposes of the Project:
+  * Allow nurses to manage patients, appointments, and visits information.
+  * Allow nurses to keep track of lab test results and diagnoses on behalf of doctors.
+  * Allow administrator generate special reports about lab test results.
    
