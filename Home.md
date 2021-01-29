@@ -11,3 +11,4 @@ Purposes of the Project:
   * Allow nurses to keep track of lab test results and diagnoses on behalf of doctors.
   * Allow administrator generate special reports about lab test results.
    
+Product Backlog: https://github.com/alayor-westga/CS6232_SmartClinicProject/blob/main/docs/backlog.pdf
