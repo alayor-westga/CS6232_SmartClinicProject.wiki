@@ -14,3 +14,5 @@ Purposes of the Project:
 Product Backlog: https://github.com/alayor-westga/CS6232_SmartClinicProject/blob/main/docs/backlog.pdf
 
 UI Mock-ups: https://github.com/alayor-westga/CS6232_SmartClinicProject/blob/main/docs/mockups.pdf
+
+ERD: https://github.com/alayor-westga/CS6232_SmartClinicProject/blob/main/docs/erd.pdf
