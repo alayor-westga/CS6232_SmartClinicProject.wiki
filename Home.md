@@ -15,4 +15,4 @@ Product Backlog: https://github.com/alayor-westga/CS6232_SmartClinicProject/blob
 
 UI Mock-ups: https://github.com/alayor-westga/CS6232_SmartClinicProject/blob/main/docs/mockups.pdf
 
-EERD: https://github.com/alayor-westga/CS6232_SmartClinicProject/blob/main/docs/Smart_Clinic_EERD.pdf
+EERD: https://github.com/alayor-westga/CS6232_SmartClinicProject/blob/0989838beb74121028b4addae3373d03127914f4/docs/Smart_Clinic_EERD.pdf
