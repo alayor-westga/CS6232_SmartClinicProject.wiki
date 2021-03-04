@@ -11,7 +11,7 @@ Requirements and Issues
 
 * search for a patient's personal information by criteria(DOB, or last name and first name together, or DOB and last name) [#7](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/7)
 
-* search for a patient, then view his/her appointments (past and future)
+* search for a patient, then view his/her appointments (past and future) [#8](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/8)
 
 * enter routine checkups for a patient
 
