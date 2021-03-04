@@ -1,6 +1,6 @@
 Requirements and Issues
 
-* log in and log out (Currently, you may store the password as plain text in the DB. However, in the future iterations, I expect to see you store hashed passwords in the DB. Just keep it in mind) (#1)
+* log in and log out (Currently, you may store the password as plain text in the DB. However, in the future iterations, I expect to see you store hashed passwords in the DB. Just keep it in mind) ([#1](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/1))
     * Display the name and username of the user who is logged in
 
 * register and edit a patient (make sure field validation is performed, e.g. ssn should be 9 digits, use a combo box for the state, gender, etc.)
