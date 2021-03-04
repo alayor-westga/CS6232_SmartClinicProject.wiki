@@ -9,7 +9,7 @@ Requirements and Issues
   * make sure there is no double booking of the same doctor at the same time [#5](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/5)
   * allow editting an appointment at least 24 hours before the appointment time [#6](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/6)
 
-* search for a patient's personal information by criteria(DOB, or last name and first name together, or DOB and last name)
+* search for a patient's personal information by criteria(DOB, or last name and first name together, or DOB and last name) [#7](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/7)
 
 * search for a patient, then view his/her appointments (past and future)
 
