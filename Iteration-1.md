@@ -1,0 +1,18 @@
+Requirements and Issues
+
+* log in and log out (Currently, you may store the password as plain text in the DB. However, in the future iterations, I expect to see you store hashed passwords in the DB. Just keep it in mind) (#1)
+    * Display the name and username of the user who is logged in
+
+* register and edit a patient (make sure field validation is performed, e.g. ssn should be 9 digits, use a combo box for the state, gender, etc.)
+
+* create an appointment
+  * make sure there is no double booking of the same doctor at the same time
+  * allow editting an appointment at least 24 hours before the appointment time
+
+* search for a patient's personal information by criteria(DOB, or last name and first name together, or DOB and last name)
+
+* search for a patient, then view his/her appointments (past and future)
+
+* enter routine checkups for a patient
+
+* search for a patient's visit information (e.g. routine checkups)
