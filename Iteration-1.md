@@ -15,4 +15,4 @@ Requirements and Issues
 
 * enter routine checkups for a patient [#9](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/9) [#10](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/10) [#11](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/11)
 
-* search for a patient's visit information (e.g. routine checkups)
+* search for a patient's visit information (e.g. routine checkups) [#12](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/12)
