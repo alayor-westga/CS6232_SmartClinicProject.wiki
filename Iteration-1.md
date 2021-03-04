@@ -13,6 +13,6 @@ Requirements and Issues
 
 * search for a patient, then view his/her appointments (past and future) [#8](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/8)
 
-* enter routine checkups for a patient [#9](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/9)
+* enter routine checkups for a patient [#9](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/9) [#10](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/10) [#11](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/11)
 
 * search for a patient's visit information (e.g. routine checkups)
