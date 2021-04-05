@@ -1,0 +1,14 @@
+Implement the following features:
+
+Nurse
+
+1) order tests 
+2) enter test results 
+3) enter final diagnosis
+4) Search for a patient's test results if the patient has visited the clinic for that appointment
+5) store hashed passwords in the DB
+
+
+Administrator 
+1) log in and log out 
+2) add/view/update nurse --need to allow the user to add/update username and password for the nurse.
