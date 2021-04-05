@@ -11,4 +11,4 @@ Nurse
 
 Administrator 
 1) log in and log out [#40](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/40)
-2) add/view/update nurse --need to allow the user to add/update username and password for the nurse.
+2) add/view/update nurse --need to allow the user to add/update username and password for the nurse. [#51](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/51) 
