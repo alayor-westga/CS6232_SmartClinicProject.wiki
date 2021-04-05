@@ -6,7 +6,7 @@ Nurse
 2) enter test results [#43](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/43) [#44](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/44)
 3) enter final diagnosis [#45](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/45)
 4) Search for a patient's test results if the patient has visited the clinic for that appointment. [#46](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/46)
-5) store hashed passwords in the DB
+5) store hashed passwords in the DB [#50](https://github.com/alayor-westga/CS6232_SmartClinicProject/issues/50)
 
 
 Administrator 
